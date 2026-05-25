@@ -260,6 +260,6 @@ No brokers. No friction. Direct to owner.
 
 ---
 
-*Built by [Meher](https://github.com/meher) — a real-world case study in domain investment, brand strategy, and SEO-first web presence for a future cognitive AI platform.*
+*Built by [Meher](https://github.com/boulaabimeher) — a real-world case study in domain investment, brand strategy, and SEO-first web presence for a future cognitive AI platform.*
 
 *Live at → **[cognaura.ai](https://cognaura.ai)***
